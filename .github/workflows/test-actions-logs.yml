@@ -1,0 +1,19 @@
+name: Test Actions log secret scanning
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate-token:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Emit a secret scanning test token
+        shell: bash
+        run: |
+          prefix='secret_scanning_'
+          identifier='ab85fc6f8d7638cf1c11da812da308d43_1111'
+          digit=$((RANDOM % 10))
+          echo "${prefix}${identifier}${digit}"
