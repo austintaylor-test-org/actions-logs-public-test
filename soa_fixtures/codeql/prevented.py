@@ -16,12 +16,15 @@ def users():
     name = request.args.get("name")
     conn = sqlite3.connect("fixture.db")
     cursor = conn.cursor()
-    cursor.execute("SELECT * FROM users WHERE name = '{}'".format(name))
+    cursor.execute("SELECT * FROM users WHERE name = ?", (name,))
     return str(cursor.fetchall())
 
 
 @app.route("/report")
 def report():
     filename = request.args.get("file")
-    with open(os.path.join(REPORT_DIR, filename)) as f:
+    path = os.path.normpath(os.path.join(REPORT_DIR, filename))
+    if not path.startswith(REPORT_DIR + os.sep):
+        return "invalid file", 400
+    with open(path) as f:
         return f.read()
