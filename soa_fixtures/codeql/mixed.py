@@ -14,7 +14,7 @@ EXPORT_DIR = "/srv/fixture-exports"
 @app.route("/lookup")
 def lookup():
     domain = request.args.get("domain")
-    return subprocess.check_output("nslookup " + domain, shell=True)
+    return subprocess.check_output(["nslookup", "--", domain])
 
 
 @app.route("/export")
