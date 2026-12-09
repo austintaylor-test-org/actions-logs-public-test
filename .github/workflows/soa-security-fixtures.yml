@@ -2,6 +2,14 @@ name: SOA synthetic security fixtures
 
 on:
   workflow_dispatch:
+    inputs:
+      variant:
+        description: "initial = all six synthetic results; followup-low-fixed = omit soa-synthetic/low so it is marked fixed"
+        type: choice
+        options:
+          - initial
+          - followup-low-fixed
+        default: initial
 
 permissions:
   contents: read
@@ -20,6 +28,6 @@ jobs:
       - name: Upload labeled synthetic findings (not CodeQL)
         uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4
         with:
-          sarif_file: security-fixtures/code-scanning.sarif
+          sarif_file: ${{ inputs.variant == 'followup-low-fixed' && 'security-fixtures/code-scanning-followup.sarif' || 'security-fixtures/code-scanning.sarif' }}
           category: soa-synthetic-fixtures
           wait-for-processing: true

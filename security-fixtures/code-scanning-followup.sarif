@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "SOA synthetic fixtures (NOT CodeQL)",
+          "version": "1.0.0",
+          "informationUri": "https://github.com/austintaylor-test-org/actions-logs-public-test/tree/main/security-fixtures",
+          "rules": [
+            {
+              "id": "soa-synthetic/critical",
+              "shortDescription": {
+                "text": "SYNTHETIC critical screenshot fixture"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. Remove this result and re-upload to simulate a synthetic fix; no application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "9.1",
+                "precision": "very-high"
+              }
+            },
+            {
+              "id": "soa-synthetic/high-a",
+              "shortDescription": {
+                "text": "SYNTHETIC high screenshot fixture A"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. No application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "8.1",
+                "precision": "very-high"
+              }
+            },
+            {
+              "id": "soa-synthetic/high-b",
+              "shortDescription": {
+                "text": "SYNTHETIC high screenshot fixture B"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. No application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "7.5",
+                "precision": "very-high"
+              }
+            },
+            {
+              "id": "soa-synthetic/medium-a",
+              "shortDescription": {
+                "text": "SYNTHETIC medium screenshot fixture A"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. No application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "6.1",
+                "precision": "very-high"
+              }
+            },
+            {
+              "id": "soa-synthetic/medium-b",
+              "shortDescription": {
+                "text": "SYNTHETIC medium screenshot fixture B"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. No application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "4.3",
+                "precision": "very-high"
+              }
+            },
+            {
+              "id": "soa-synthetic/low",
+              "shortDescription": {
+                "text": "SYNTHETIC low screenshot fixture"
+              },
+              "fullDescription": {
+                "text": "Fabricated analytics test finding on harmless text. Not a real vulnerability or CodeQL result."
+              },
+              "help": {
+                "text": "Test data only. No application remediation is needed."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "synthetic",
+                  "test-fixture"
+                ],
+                "security-severity": "3.1",
+                "precision": "very-high"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "soa-synthetic/critical",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "SYNTHETIC ONLY: critical analytics fixture, not an exploitable defect."
+          },
+          "fingerprints": {
+            "soaSynthetic/v1": "critical"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "security-fixtures/findings.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "soa-synthetic/high-a",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "SYNTHETIC ONLY: high analytics fixture A, not an exploitable defect."
+          },
+          "fingerprints": {
+            "soaSynthetic/v1": "high-a"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "security-fixtures/findings.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "soa-synthetic/high-b",
+          "ruleIndex": 2,
+          "level": "error",
+          "message": {
+            "text": "SYNTHETIC ONLY: high analytics fixture B, not an exploitable defect."
+          },
+          "fingerprints": {
+            "soaSynthetic/v1": "high-b"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "security-fixtures/findings.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "soa-synthetic/medium-a",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "SYNTHETIC ONLY: medium analytics fixture A, not an exploitable defect."
+          },
+          "fingerprints": {
+            "soaSynthetic/v1": "medium-a"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "security-fixtures/findings.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "soa-synthetic/medium-b",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "SYNTHETIC ONLY: medium analytics fixture B, not an exploitable defect."
+          },
+          "fingerprints": {
+            "soaSynthetic/v1": "medium-b"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "security-fixtures/findings.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

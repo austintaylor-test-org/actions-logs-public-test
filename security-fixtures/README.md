@@ -59,6 +59,16 @@ current-time state transitions. Do not modify the existing secret alerts.
 Dependabot fixed states require replacing/removing affected manifest entries
 and waiting for re-ingestion; reopening a dismissed alert is a separate action.
 
+### Applied lifecycle scenario
+
+`code-scanning-followup.sarif` is identical to `code-scanning.sarif` except it
+omits the `soa-synthetic/low` result. Dispatching the workflow with
+`-f variant=followup-low-fixed` uploads it under the same category, so that
+synthetic alert is marked fixed; `findings.txt` is intentionally unchanged.
+Separately, one synthetic alert was dismissed as `used in tests` and another was
+dismissed then reopened via the API. Re-running with `variant=initial` would
+reintroduce the low finding.
+
 Actual CodeQL PR coverage requires supported source code, actual CodeQL analysis
 on a real PR, and any required default-branch workflow setup. Merged/fixed PR
 metrics require real reviewed/merged test PRs and findings detected by CodeQL,
