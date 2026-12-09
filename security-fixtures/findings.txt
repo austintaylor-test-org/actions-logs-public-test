@@ -1,0 +1,6 @@
+SYNTHETIC ONLY: critical screenshot marker; no vulnerable code.
+SYNTHETIC ONLY: high screenshot marker A; no vulnerable code.
+SYNTHETIC ONLY: high screenshot marker B; no vulnerable code.
+SYNTHETIC ONLY: medium screenshot marker A; no vulnerable code.
+SYNTHETIC ONLY: medium screenshot marker B; no vulnerable code.
+SYNTHETIC ONLY: low screenshot marker; no vulnerable code.

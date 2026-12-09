@@ -1,0 +1,6 @@
+# TEST DATA ONLY. Never install, import, build, or execute these dependencies.
+# Deliberately affected versions for real Dependabot advisory matching.
+# This manifest is not used by any workflow or application.
+Jinja2==2.11.2
+urllib3==1.26.4
+requests==2.25.0
